@@ -1,0 +1,8 @@
+# Native PreReached witness modules of this tree, read by check_native_decide.py:
+# one module per line, `<path relative to the repository root> <exact number of
+# native_decide uses>`. A missing module, a missing use and an extra use all fail
+# the gate. Adding a native witness is one reviewed line here, next to the exact
+# generated axiom named in `nativePreReachedAxioms` by its provenance instance
+# (verifier/docs/PROVE_A_FUNCTION.md, "Non-vacuity").
+#
+# No entry is the kernel-only case.
